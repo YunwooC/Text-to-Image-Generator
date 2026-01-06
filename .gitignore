@@ -1,0 +1,12 @@
+.DS_STORE
+__pycache__/
+runs/
+output/
+data/
+venv/
+cvae_model.pth
+cvae_model_onehot.pth
+celeba_cvae_model.pth
+celeba_hq_clip_embeddings.pt
+mnist_clip_embeddings.pt
+celeba_clip_embeddings.pt
